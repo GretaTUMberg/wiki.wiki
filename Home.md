@@ -1,6 +1,9 @@
 ## Frontend
 ### ReactJS
 * Tutorial: https://reactjs.org/tutorial/tutorial.html
+* React Bootstrap: https://react-bootstrap.github.io/
+* Material Components: https://material-ui.com/
+
 ## Geolocation 
 * Geolocation API (Chrome): https://developers.google.com/web/fundamentals/native-hardware/user-location
 
@@ -11,3 +14,4 @@
 ## API
 * HERE REST-API: https://developer.here.com/documentation
 * HERE JS: https://developer.here.com/documentation/maps/dev_guide/topics/overview.html
+* Google Maps: https://cloud.google.com/maps-platform/
