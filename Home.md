@@ -5,7 +5,8 @@
 * Geolocation API (Chrome): https://developers.google.com/web/fundamentals/native-hardware/user-location
 
 ## Backend
-TBD
+### Python
+* Flask: https://www.palletsprojects.com/p/flask/
 
 ## API
 * HERE REST-API: https://developer.here.com/documentation
