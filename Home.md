@@ -2,7 +2,8 @@
 ### ReactJS
 * Tutorial: https://reactjs.org/tutorial/tutorial.html
 * React Bootstrap: https://react-bootstrap.github.io/
-* Material Components: https://material-ui.com/
+* Material Design: https://material.io/develop/web/
+* Material-UI: https://material-ui.com/
 
 ## Geolocation 
 * Geolocation API (Chrome): https://developers.google.com/web/fundamentals/native-hardware/user-location
