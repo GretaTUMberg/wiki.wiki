@@ -5,14 +5,14 @@
 * Material Components: https://material-ui.com/
 
 ## Geolocation 
-* Geolocation API (Chrome): 
-    1. https://developers.google.com/web/fundamentals/native-hardware/user-location
-    2. https://filterpy.readthedocs.io/en/latest/index.html
+* Geolocation API (Chrome): https://developers.google.com/web/fundamentals/native-hardware/user-location
 
 ## Backend
 ### Python
 * Flask: https://www.palletsprojects.com/p/flask/
-* Kalman Filter: https://pykalman.github.io/
+* Kalman Filter: 
+    - https://pykalman.github.io/
+    - https://filterpy.readthedocs.io/en/latest/index.html
 
 ## API
 * HERE REST-API: https://developer.here.com/documentation
