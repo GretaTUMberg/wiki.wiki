@@ -5,7 +5,9 @@
 * Material Components: https://material-ui.com/
 
 ## Geolocation 
-* Geolocation API (Chrome): https://developers.google.com/web/fundamentals/native-hardware/user-location
+* Geolocation API (Chrome): 
+    1. https://developers.google.com/web/fundamentals/native-hardware/user-location
+    2. https://filterpy.readthedocs.io/en/latest/index.html
 
 ## Backend
 ### Python
