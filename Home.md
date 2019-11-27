@@ -13,6 +13,7 @@
 * Kalman Filter: 
     - https://pykalman.github.io/
     - https://filterpy.readthedocs.io/en/latest/index.html
+* Low pass filter: TBD
 
 ## API
 * HERE REST-API: https://developer.here.com/documentation
