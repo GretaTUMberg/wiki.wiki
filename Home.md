@@ -10,6 +10,7 @@
 ## Backend
 ### Python
 * Flask: https://www.palletsprojects.com/p/flask/
+* Kalman Filter: https://pykalman.github.io/
 
 ## API
 * HERE REST-API: https://developer.here.com/documentation
